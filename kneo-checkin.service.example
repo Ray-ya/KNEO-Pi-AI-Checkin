@@ -1,0 +1,17 @@
+[Unit]
+Description=KNEO Pi Smart Face Check-in System (KL730 NPU)
+After=local-display.service leipzig-drivers.service network.target
+Wants=local-display.service
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=<INSTALL_DIR>
+Environment=DISPLAY=:0
+Environment=HOME=/root
+ExecStart=/bin/bash <INSTALL_DIR>/start.sh
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

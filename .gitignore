@@ -1,0 +1,55 @@
+# Images & Media
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+*.gif
+*.ico
+*.wav
+*.mp4
+
+# Presentations & Reports
+*.pptx
+*.pdf
+
+# Databases, Face Data & Backups
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.csv
+*.npy
+*.npz
+backup*/
+data/
+photos/
+
+# Model Weights & Firmware
+models/
+firmware/
+*.nef
+*.onnx
+*.pt
+*.pth
+*.tar
+
+# Secrets, Env & Network Configs
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.nmconnection*
+*credentials*
+*secret*
+*token*
+
+# Logs & Python Cache
+*.log
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+dataset_workspace/
